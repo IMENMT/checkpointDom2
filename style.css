@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#color-box {
+    width: 250px;
+    height: 250px;
+    background-color: steelblue;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+#change-color-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#change-color-btn:hover {
+    background-color: #0056b3;
+}
